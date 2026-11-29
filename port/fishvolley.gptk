@@ -1,0 +1,25 @@
+# Fish Volley gptokeyb mapping (game input map -> keyboard)
+# Game P1 bindings: move_left=S, move_right=F, move_up=E, move_down=D (2P uses arrows)
+# accept = space/enter (menus)
+start = esc
+select = esc
+
+up = e
+down = d
+left = s
+right = f
+
+left_analog_up = e
+left_analog_down = d
+left_analog_left = s
+left_analog_right = f
+
+a = space
+b = enter
+x = space
+y = space
+
+deadzone_mode = sloped_scaled_axial
+deadzone = 1000
+deadzone_scale = 6
+deadzone_delay = 16
